@@ -1,0 +1,13 @@
+@mixin custome-btn($bg-color, $text-color){
+	background: $bg-color;
+	color: $text-color;
+	padding: 10px 20px;
+	border: none;
+	border-radius: 5px;
+	cursor: pointer;
+	transition: background 0.3s ease;
+
+	&:hover{
+		background: darken($bg-color, 10%);
+	}
+}

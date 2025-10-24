@@ -1,0 +1,20 @@
+*{
+	padding:0%;
+	margin:0;
+	box-sizing:border-box;
+}
+
+main{
+	padding: 2rem 5rem;
+}
+
+main > header{
+	display: flex;
+	justify-content: space-around;
+	flex-direction: row;
+	justify-content: space-around;
+	border: 2px solid black;
+	border-radius: 30px;
+	align-items: center;
+	flex-wrap: wrap;
+}
